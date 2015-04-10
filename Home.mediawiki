@@ -12,3 +12,5 @@
 * Ovdje možete naći zapisnik sa intervjua : [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/wiki/Intervju Intervju]
 
 * Ovdje možete pogledati ponudu: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Ponuda.pdf Ponuda]
+
+* Ovdje možete pogledati SRS: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/SRS-CODE9.pdf SRS_CODE9]
