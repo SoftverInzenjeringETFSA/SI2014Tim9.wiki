@@ -13,6 +13,8 @@
 
 * Ovdje možete pogledati ponudu: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Ponuda.pdf Ponuda]
 
-* Ovdje možete pogledati SRS: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/SRS-CODE9.pdf SRS_CODE9]
+* Ovdje možete pogledati SRS: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/SRS-CODE9.pdf SRS_CODE9_v1.0]
+
+* Ovdje možete pogledati ISPRAVLJEN SRS: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/SRS-CODE9_UPDATE.pdf SRS_CODE9_v1.1]
 
 * Ovdje možete pogledati Specifikaciju UI: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Specifikacija-korisnickog-interfejsa.pdf GUI_CODE9]
