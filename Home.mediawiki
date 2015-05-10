@@ -10,7 +10,7 @@
 * Mehanović Adnan
 <br /><br />
 
-==== Dizajn:
+==== Dizajn: ====
 * Ovdje možete naći zapisnik sa intervjua : [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/wiki/Intervju Intervju]
 
 * Ovdje možete pogledati ponudu: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Ponuda.pdf Ponuda]
@@ -21,7 +21,7 @@
 
 * Ovdje možete pogledati Specifikaciju UI: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Specifikacija-korisnickog-interfejsa.pdf GUI_CODE9]
 
-==== Implementacija
+==== Implementacija ====
 
 * Ovdje se nalazi uputstvo za razvojni tim: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Uputstvo-za-razvojni-tim.pdf UPUTSTVO_CODE9_v1.0]
 
