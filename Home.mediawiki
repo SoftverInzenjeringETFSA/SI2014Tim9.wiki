@@ -29,3 +29,5 @@
 ==== Instalacija ====
 
 * Ovdje se nalazi uputstvo za instalaciju: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Uputstvo%20za%20instalaciju.pdf Instalaciono_uputstvo_CODE9]
+
+* Izvršna instalaciona datoteka: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Instalacioni%20fajlovi/%C5%A0ahMat.zip]
