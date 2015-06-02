@@ -28,4 +28,4 @@
 
 ==== Instalacija ====
 
-* Ovdje se nalazi uputstvo za instalaciju: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Uputstvo%20za%20instalaciju.pdf Instalaciono_uputstvo_CODE9]]
+* Ovdje se nalazi uputstvo za instalaciju: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Uputstvo%20za%20instalaciju.pdf Instalaciono_uputstvo_CODE9]
