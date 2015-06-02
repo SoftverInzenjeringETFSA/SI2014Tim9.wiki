@@ -30,4 +30,6 @@
 
 * Ovdje se nalazi uputstvo za instalaciju: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Uputstvo%20za%20instalaciju.pdf Instalaciono_uputstvo_CODE9]
 
-* Izvršna instalaciona datoteka: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Instalacioni%20fajlovi/%C5%A0ahMat.zip ŠahMat.exe]
+* Izvršna instalaciona datoteka: [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Instalacioni%20fajlovi/%C5%A0ahMat.zip ŠahMat_v1.0]
+
+* Izvršna instalaciona datoteka (klijent-server): [//github.com/SoftverInzenjeringETFSA/SI2014Tim9/blob/master/Instalacioni%20klijent-server%20verzija/%C5%A0ahMat.zip ŠahMat_v2.0]
